@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>EasyMed | Register</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet">
+
+  <style>
+    body {
+      min-height: 100vh;
+      background: 
+        linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1600&q=80");
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-family: "Segoe UI", sans-serif;
+    }
+
+    .card {
+      width: 360px;
+      padding: 30px;
+      border-radius: 16px;
+      background-color: rgba(255, 255, 255, 0.97);
+      border-top: 6px solid #0d6efd; /* Blue accent border */
+      animation: fadeIn 0.8s ease-in-out; /* Smooth fade animation */
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(15px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+
+    .icon-circle {
+      width: 70px;
+      height: 70px;
+      background: #e7f1ff;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      margin: 0 auto 15px;
+    }
+
+    .icon-circle i {
+      font-size: 34px;
+      color: #0d6efd;
+    }
+  </style>
+</head>
+
+<body>
+
+<div class="card shadow-lg">
+  <div class="icon-circle">
+    <i class="bi bi-heart-pulse-fill"></i> <!-- Medical icon -->
+  </div>
+
+  <h3 class="text-center text-primary mb-3">Patient Registration</h3>
+
+  <form method="POST" action="/register">
+    <input class="form-control mb-2" name="name" placeholder="Full Name" required>
+    <input class="form-control mb-2" type="email" name="email" placeholder="Email" required>
+    <input class="form-control mb-2" type="password" name="password" placeholder="Password" required>
+    <input class="form-control mb-2" name="age" placeholder="Age" required>
+    <input class="form-control mb-2" name="gender" placeholder="Gender" required>
+    <input class="form-control mb-3" name="phone" placeholder="Phone" required>
+    <button class="btn btn-success w-100">Register</button>
+  </form>
+</div>
+
+</body>
+</html>
